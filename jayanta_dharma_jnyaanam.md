@@ -24,9 +24,7 @@ In typical śātric style, Jayanta’s text is presented in the form of a suppre
 
 ### Criticizing the definition of perception presented by Jaimini
 
-Awareness of an object arising with the present and proper operation of
-a person's sense faculties; this is perception. It cannot ground
-evaluative judgments because of its dependence on something present. 
+When the present and proper operation of a person's sense faculties generates awareness, it is perception. It cannot ground evaluative judgments because of its dependence on something present. 
 {: .quote}
 (Mīmāmsā Sūtram [MS] 1.1.4)
 {: .examplecaption}
@@ -106,8 +104,7 @@ fix the definition by transposing the words 'present' and 'this':
 **(Upavarṣa)** That which deviates from its object cannot be perceived.
 What is perception, then?
 
-Awareness of an object arising with the proper operation of the sense
-faculties on this, when present, is perception.
+When the proper operation of a person's sense faculties on it generates awareness, perception is present.
 {: .quote}
 
 When the object which forms the content of a judgment is the same object
