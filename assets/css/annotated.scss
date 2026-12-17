@@ -14,25 +14,25 @@
 .annotation.topLevelDrawerItemHandle {
     vertical-align: super;
     font-size: 12px;
-    color: $red;
+    color: $marker;
     font-weight: bold;
     margin-left: -30px;
 }
 .annotation.topLevelDrawerItemHandle:hover {
     cursor: pointer;
-    color: $red-dk;
+    color: $marker-hover;
     font-weight: bold;
 }
 .annotation.drawerItemHeaderClose {
     vertical-align: super;
     font-size: 14px;
-    color: $red;
+    color: $marker;
     text-align: right;
     font-weight: bold;
 }
 .annotation.drawerItemHeaderClose:hover {
     cursor: pointer;
-    color: $red-dk;
+    color: $marker-hover;
     font-weight: bold;
 }
 .annotation.drawerItemHeader {
@@ -40,7 +40,7 @@
     width: 100%;
     border-bottom: solid;
     border-width: 2px;
-    border-color: $fg;
+    border-color: $border;
 }
 .annotation.drawerItemHeaderTitle {
     text-align: left;
@@ -52,7 +52,7 @@
     border-width: 3px;
     padding: 10px 20px 10px 20px;
     box-sizing: border-box;
-    border-color: $fg;
+    border-color: $border;
    // border-color: #f0e5bc;
 }
 .annotation.drawerHeader {
@@ -60,7 +60,7 @@
     //top: 100%;
     // margin-top: 5px;
     font-size: 28px;
-    color: $red;
+    color: $marker;
     font-weight: regular;
     display: none;
 }
@@ -70,7 +70,7 @@
 }
 .annotation.drawerHeader:hover {
     cursor: pointer;
-    color: $red-dk;
+    color: $marker-hover;
     font-weight: bold;
 }
 
@@ -115,7 +115,7 @@
     font-size: 12px;
     position: relative;
     display: inline-block;
-    color: $red;
+    color: $marker;
     padding-left: 3px;
     font-weight: bold;
     //border-bottom: 3px dotted #0066CC;
@@ -126,7 +126,7 @@
 .annotation.tl {
     position: relative;
     display: inline-block;
-    border-bottom: 2px dotted $dim;
+    border-bottom: 2px dotted $tl-underline;
     //font-style: italic;
 }
 
@@ -136,7 +136,7 @@
     font-size: 12px;
     position: relative;
     display: inline-block;
-    color: $red;
+    color: $marker;
     padding-left: 3px;
     font-weight: bold;
     //border-bottom: 3px dotted #0066CC;
@@ -147,8 +147,8 @@
 .annotation.tl  .tltxt {
   visibility: hidden;
   // width: 120px;
-  background-color: $fg;
-  color: $bg;
+  background-color: $tooltip-bg;
+  color: $tooltip-fg;
   text-align: center;
   padding: 5px;
   border-radius: 6px;

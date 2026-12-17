@@ -1,0 +1,32 @@
+// solarized-selenized-white palette, from
+// solarized-emacs/solarized-palettes.el
+$sw-white:   #ffffff; // base03
+$sw-dim:     #878787; // base01
+$sw-fg:      #474747; // base0
+$sw-fg-em:   #282828; // base1
+$sw-red:     #d6000c;
+$sw-red-dk:  #a4291b; // red-1fg
+$sw-violet:  #7f51d6;
+$sw-blue:    #0064e4;
+$sw-green:   #1d9700;
+
+// Theme roles, used by main.scss and annotated.scss
+$bg:           $sw-white;
+$fg:           $sw-fg;
+$link:         $sw-fg;
+$h1:           $sw-blue; // solarized markdown-header-face
+$h2:           $sw-blue;
+$h3:           $sw-blue;
+$h4:           $sw-blue;
+$h5:           $sw-blue; // also used for h6
+$quote:        $sw-green;
+$code:         $sw-violet;
+$nav:          $sw-blue;
+$table-border: $sw-fg-em;
+
+$marker:       $sw-red;
+$marker-hover: $sw-red-dk;
+$border:       $sw-fg;
+$tl-underline: $sw-dim;
+$tooltip-bg:   $sw-fg;
+$tooltip-fg:   $sw-white;
