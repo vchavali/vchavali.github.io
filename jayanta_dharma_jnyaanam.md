@@ -26,7 +26,7 @@ In typical śātric style, Jayanta’s text is presented in the form of a suppre
 
 Awareness of an object arising with the present and proper operation of
 a person's sense faculties; this is perception. It cannot ground
-normative judgments because of its dependence on something present. 
+evaluative judgments because of its dependence on something present. 
 {: .quote}
 (Mīmāmsā Sūtram [MS] 1.1.4)
 {: .examplecaption}
@@ -35,13 +35,13 @@ The followers of Jaimini do not consider this aphorism to be primarily
 for the sake of a definition; since, then, it would fail to connect with
 the preceding assertion:
 
-Something identified by a rule as "good" is called a **norm** [dharmaḥ].
+The object that we understand from a rule as the aim of an action is called **value** [dharmaḥ].
 {: .quote}
 (MS 1.1.2)
 {: .examplecaption}
 
 Rather, a definition is presented just to show that perception, by
-virtue of this definition, cannot ground normative judgments. To quote:
+virtue of this definition, cannot ground evaluative judgments. To quote:
 
 This being the case, reviewing the definition of perception would make sense. 
 {: .quote}
@@ -136,13 +136,9 @@ over-extension remains.
 
 Now, some say:
 
-**(Kumārila)** Why are you obsessing over this? We do not take this to be statement of a defintion at all, but as just a general paraphrase. To explain: the aphorism argues for perception's inability to ground normative judgments by paraphrasing our common-sense understanding of how perception works.
+**(Kumārila)** Why are you obsessing over this? We do not take this to be statement of a defintion at all, but as just a general paraphrase. To explain: the aphorism argues for perception's inability to ground evaluative judgments by paraphrasing our common-sense understanding of how perception works.
 
-Perception is not evidential with respect to normativity because it
-depends on a present object; i.e. it grasps an object that is present. And, normativity is not something *present*. As the semantic content of sentences
-like "one ought to perform ritual", "one ought to give", "one ought
-to sacrifice", etc., it is not the sort of thing to which temporal
-divisions like past, present, and future can be applied.
+Perception is not evidential with respect to value because it depends on a present object; i.e. it grasps an object that is present. And, value is not something *present*. As the semantic content of sentences like "one ought to perform ritual", "one ought to give", "one ought to sacrifice", etc., it is not the sort of thing to which temporal divisions like past, present, and future can be applied.
 
 And if you ask why the text even mentions: "awareness of an object
 arising with the present and proper operation of the sense faculties;
@@ -167,8 +163,7 @@ explaining what the reason amounts to.
 {: .examplecaption}
 
 So, we must independently describe the nature of perception in order to
-exclude its grasping of the normative. Perception can't grasp normative
-properties because of its nature as perception. This is how it is with
+exclude its grasping of value. Perception can't grasp values because of its nature as perception. This is how it is with
 our perception; and, so it is with others, as well. Insofar as this is
 the true intention of the aphorism, there is no scope for such issues as
 over-extension, etc.
@@ -176,7 +171,7 @@ over-extension, etc.
 ### Attacking the aphorism, even as a review
 
 **(Jayanta)** Well, this wouldn't impress a real philosopher: *Whose*
-perception are you trying to prove as not capable of grounding normative
+perception are you trying to prove as not capable of grounding evaluative 
 judgments, anyway? The perception of people like us? Or the perception
 of sages?
 
@@ -184,7 +179,7 @@ If you're talking about the perception of people like us; well, since
 no one argues with that—why are you wasting your breath? But, if
 you're talking about the perception of sages; since you don't even
 agree that there is such a thing as "the perception of sages", how can you
-prove that it can't ground normative judgment?
+prove that it can't ground evaluative judgment?
 
 Since (according to you) the property possessor does not exist, your arguments from
 "dependence on a present object" or "the nature of perception", etc., all
@@ -201,9 +196,9 @@ defeat yourself in the very statement of your thesis.
 {: .quote}
 
 The opponent holds that there exists a type of perception called sage
-perception that grasps normative properties. By reusing this position,
-you end up saying that that which grasps normative properties can't
-grasp normative properties.
+perception that grasps values. By reusing this position,
+you end up saying that that which grasps value can't
+grasp value.
 
 An argument can't be constructed in dependence on the opponent's
 conclusions. Even as you lay it out, it loses its support.
@@ -220,7 +215,7 @@ someone holds entails certain conclusions, which they may find undesirable. The
 opponent accepts the premises that perception depends on something
 present and that it is the result of sensory operation on a present
 object. If we use these premises to show that, for them, perception
-can't ground normative judgments; what's the problem?
+can't ground evaluative judgments; what's the problem?
 
 **(Jayanta)** No, that's not how it works,
 
@@ -231,7 +226,7 @@ Or, to put it another way: you can't argue about whether a
 flower that grows in the sky would smell sweet or not.
 
 Or, else, fine. So, what. Let's say it *is* a deductive argument. It
-still depends on entailments between the relevant facts. And, there's no way for people like us to have access to these entailment relations. Who, after all, can really say it's true for everyone that perception can't grasp the normative. You don't know that my perception can't grasp normative properties. I don't know that your perception can't grasp normative properties. And neither of us knows this about some third person.
+still depends on entailments between the relevant facts. And, there's no way for people like us to have access to these entailment relations. Who, after all, can really say it's true for everyone that perception can't grasp values. You don't know that my perception can't grasp values. I don't know that your perception can't grasp values. And neither of us knows this about some third person.
 
 And, if you did know this about everyone. Well, then, you'd be a sage
 yourself! So, why hate on other sages?
@@ -250,7 +245,7 @@ questions.
 
 **(Kumārila)** Then, answer this: what evidence do you have for the
 existence of this "sage perception" that is supposed to have access to
-normative properties?
+value?
 
 **(Jayanta)** Here's what we say: the evidence lies in the fact that
 some perceptual faculties are superior to others.
@@ -269,7 +264,7 @@ hidden, or distant, or in the past or future, etc.
 
 **(Kumārila)** Surely, this notion of superiority doesn't extend to
 perceiving objects that are not within the innate scope of a given sense
-faculty. And normative properties are not visual objects at all. To
+faculty. And values are not visual objects at all. To
 quote:
 
 Even in the case of perceptual superiority, it does not transcend the
@@ -286,14 +281,14 @@ their intelligence, skill, or power—only involves minor improvements
 here and there; not sensing insensible things.
 {: .quote}
 
-**(Jayanta)** This response doesn't work: even if normativity falls
+**(Jayanta)** This response doesn't work: even if value falls
 outside the scope of the visual faculty of people like us, that doesn't
 mean it falls outside the scope of a sage's faculties. After all,
 objects that are hundreds of miles away or covered in darkness do not
 fall within the scope of our visual sense, but they do fall within the
 scope of Saṁpāti's or the cat's vision.
 
-### A sage grasps normative properties with their actual eyes
+### A sage grasps values with their actual eyes
 
 **(Kumārila)** Surely, if a sage's visual sense can operate on
 non-visual objects, it should even be able to grasp things like smells
@@ -308,34 +303,34 @@ as well have eyes that see flavors and the like.
 **(Jayanta)** No you wouldn't. For one thing, we're saying all the
 sensory faculties of a sage could be superior, like their eyes; not that
 everything becomes a visual object for them. But, if the argument is
-that the normative should be denied visual access for the same reason as
+that value should be denied visual access for the same reason as
 flavor: the difference is that, unlike with flavors, etc., nothing
-specifically precludes normative properties from being visual objects.
+specifically precludes values from being visual objects.
 
-In other words, how exactly did you conclude that the normative does not
+In other words, how exactly did you conclude that value does not
 fall under the scope of sage perception? That some object falls outside
 the scope of a sense faculty is determined by showing that it can fail
 to be cognized even when the sense faculty is functioning. Consider how
 we know that sound is not within the scope of the visual sense because
 we observe that sound can fail to be cognized even when our eyes are
-functioning. But, you could not know this about normative properties and
+functioning. But, you could not know this about values and
 sage perception—that the former could fail to be cognized when the
 latter is functioning—since neither one is observable by you. So, you
 have no grounds for saying that the one is outside the scope of the
 other.
 
-### The normative does lie within the scope of sage perception
+### Value does lie within the scope of sage perception
 
-**(Kumārila)** The normative has the form of an "ought" and is utterly unconnected to
+**(Kumārila)** Value has the form of an "ought" and is utterly unconnected to
 the past, present, or future. Surely it's outrageous to say it could
 ever be a visual object?
 
 **(Jayanta)** True, it would be outrageous for your eyes, or mine. But, it's not such
 a hard road to take when it comes to sages, who see all things.
 
-### Normative properties can be perceived, even if temporal distinctions don't apply to them
+### Values can be perceived, even if temporal distinctions don't apply to them
 
-**(Jayanta)** And, also: all this talk about how "the normative is not
+**(Jayanta)** And, also: all this talk about how "value is not
 temporally situated" and "our only resort to learn about it is
 scriptural statements like 'you ought to perform ritual', etc." and
 "how could we possibly investigate it through any other evidential
@@ -347,7 +342,7 @@ e.g., change one's location. If we say sages can tell that actions like
 performing the agnihotram ritual have the capacity to deliver positive
 karmic results, like heaven; what's so outrageous about this?
 
-### Or, else, normative properties could be grasped by the mind, such as in meditative perceptual states
+### Or, else, values could be grasped by the mind, such as in meditative perceptual states
 
 Or, if your real problem is with flesh-and-blood sense organs and you
 just can't accept that they could be superior in this way. Then, fine.
@@ -355,7 +350,7 @@ You can stop attacking me on this point.
 
 There is still the case of judgment derived from the mental faculty,
 such as we see arising from meditative practice, which could apprehend
-the normative in moments of intense focus, like a lover thinking of
+value in moments of intense focus, like a lover thinking of
 their beloved.
 
 And the mind can take anything as its object. There is nothing at all
@@ -368,7 +363,7 @@ see things that never existed as if standing before their eyes.
 (PV 3.282)
 {: .examplecaption}
 
-### Normative properties can—in fact—be grasped mentally; just as with objects of meditation
+### Values can—in fact—be grasped mentally; just as with objects of meditation
 
 **(Kumārila)** Come on! These are all examples of erroneous mental
 states. You can't use them as analogies for sage perception.
@@ -380,7 +375,7 @@ artifactual objects; it isn't the case that the two are the same in
 every respect. In the former case, our examples of meditative states
 arising from sadness and longing fail to be evidential specifically
 because they are struck down by defeaters. But, since this is not the
-case with perceiving normativity, the basis for denying their
+case with perceiving value, the basis for denying their
 evidentiality also does not obtain. Nonetheless, the two are equivalent
 with respect to their both being clear and manifest experiences.
 
@@ -485,7 +480,7 @@ The senses grasp only things which are present and connected to them.
 (SV K4.V84)
 {: .examplecaption}
 
-Or, conversely, if the normative were perceived it would have to be as a present object.
+Or, conversely, if value were perceived it would have to be as a present object.
 
 **(Jayanta)** Please. You yourself admitted at one point that it's possible to perceive objects not situated in the present time:
 
@@ -496,7 +491,7 @@ When we see silver, we see it possessing the property 'durability'
 
 So, you must accept that perceptions, such as "my brother will come tomorrow", can be of objects not occurring in the present.
 
-And, this being the case, just as people like us can see that our brother will come, so too can the perceptual faculties of sages operate over the future and the normative. So, we have answered your challenge against sage perception:
+And, this being the case, just as people like us can see that our brother will come, so too can the perceptual faculties of sages operate over the future and value. So, we have answered your challenge against sage perception:
 
 Just those sorts of instruments of knowledge and those sorts of objects disclosed by them which we see existing in the world today; these are all there have ever been since the dawn of time.
 {: .quote}

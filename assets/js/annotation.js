@@ -160,7 +160,7 @@ class DrawerItem {
 <table class="annotation drawerItemHeader">
 <tr>
 <th class="annotation drawerItemHeaderTitle">${headerTitle}</th>
-<th class="annotation drawerItemHeaderClose" data-v=${this.address}>•</div>
+<th class="annotation drawerItemHeaderClose" data-v=${this.address}>•</th>
 </tr>
 </table>
 ${this.content.reduce((acc, elem) => acc+"\n"+elem.outerHTML, "")}
@@ -193,57 +193,26 @@ class DrawerItemReference {
     }
 }
 
-class Scheduler {
-    constructor() {
-	this.queue = [];
-	this.delay = 100;
-	this.environment = {};
-    }
-    add(envTag, item) {
-	this.queue.push([envTag, item]);
-    }
-    static run(scheduler) {
-	if (scheduler.queue.length != 0) {
-	    let [envTag, nextFun] = scheduler.queue.shift();
-	    setTimeout(function () {
-		scheduler.environment[envTag] = nextFun(scheduler);
-		Scheduler.run(scheduler);
-	    }, scheduler.delay);
-
-	}
-    } 
-}
-
 var drawerManager;
-var scheduler;
-function onPageLoad() {
-    scheduler = new Scheduler();
-    scheduler.add('nil',
-		  sch => loadAnnotationData());
-    scheduler.add('drawerMgr',
-		  sch => setupAnnotationDrawers());
-    scheduler.add('nil',
-		  sch => sch.environment['drawerMgr']
-		  .renderAllHTML());
-    scheduler.add('nil',
-		  sch => linkNotes(sch.environment['drawerMgr']))
-    scheduler.add('nil',
-		  sch => linkRootTextRefn(sch.environment['drawerMgr']))
-    // scheduler.add('nil',
-    // 		  sch => console.log("Completed Initialization."))
-    Scheduler.run(scheduler);
+async function onPageLoad() {
+    // Each step depends on the annotation HTML being in the DOM,
+    // so wait for the fetch to finish before building the drawers.
+    await loadAnnotationData();
+    drawerManager = setupAnnotationDrawers();
+    drawerManager.renderAllHTML();
+    linkNotes(drawerManager);
+    linkRootTextRefn(drawerManager);
 }
 
 
-function loadAnnotationData() {
+async function loadAnnotationData() {
     const annotation_div = document.querySelector(".annotation.annotationfile");
     const annotation_url = annotation_div.getAttribute('data-v') + '.html';
-    fetch(annotation_url).then(function (response) {
-	if (response.ok) {
-	    return response.text();
-	}
-	console.error(`Failed to load annotation file {annotation_url}`);
-    }).then((text) => annotation_div.innerHTML = text);
+    const response = await fetch(annotation_url);
+    if (!response.ok) {
+	throw new Error(`Failed to load annotation file ${annotation_url}`);
+    }
+    annotation_div.innerHTML = await response.text();
     console.log("Loaded Annotation Data");
 }
 
@@ -282,20 +251,6 @@ function linkRootTextRefn(drawerManager) {
 	    (item) => !(item.compareDocumentPosition(annotation_div) &
 		    Node.DOCUMENT_POSITION_CONTAINS));
     linkElementtoDrawer(Array.from(drawerManager.drawers.values()),
-			refnElements,
-			(drawer, element) =>
-			drawer.registerExternalReference(element));
-    // console.log("Linked Refn to Drawers");
-}
-
-function linkAnnotationFileRefn() {
-    const annotation_div =
-	  document.querySelector(".annotation.annotationfile");
-    const refnElements = Array.from(
-	document.querySelectorAll(".annotation.refn").filter(
-	    (item) => !(item.compareDocumentPosition(annotation_div) &
-		    Node.DOCUMENT_POSITION_CONTAINS)));
-    linkElementtoDrawer(drawerManager.values(),
 			refnElements,
 			(drawer, element) =>
 			drawer.registerExternalReference(element));
