@@ -85,7 +85,10 @@ body {
     font-style: normal;
     color: $fg;
     background: $bg;
-    font-size: 12pt; }
+    font-size: 12pt;
+    // Stop mobile Safari enlarging paragraphs but not headings
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%; }
 
 .doubleColumn {
     column-count: 2;
