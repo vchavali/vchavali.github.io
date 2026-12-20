@@ -5,25 +5,24 @@ layout: default
 
 # Svādhyāyaḥ
 
-svādhyāyān mā pramadaḥ ॥ Taittirīya।Śīkṣā।11।3 
+स्वाधायान्मा प्रमदः॥ तैत्तिरीय।शीक्षा।११।३
 {: .titlecaption}
 
 ### About
 
 <div>
-ōṁ saha nāvavatu । saha nau bhunaktu । saha vīryaṁ karavāvahai । <br>
-tejasvinām adhītam astu । mā vidviṣāvahai ॥ <br>
-ōṁ śāntiḥ śāntiḥ śāntiḥ ॥ Taittirīya।Brahmānanda।1।1 
+ॐ सह नाववतु। सह नौ भुनक्तु। सह वीर्यं करवावहै। <br>
+तेजस्विनामधीतमस्तु। मा विद्विषावहै॥ <br>
+ॐ शान्तिः। शान्तिः। शान्तिः॥ तैत्तिरीय।ब्रह्मानन्द।१।१
 </div>
 {: .quote}
 
-This is the online notebook of Pramod Chavali: a place to record my notes on whatever I've been studying or thinking about. I'm putting this here mostly as a personal journaling exercise and to inject some discipline into my own *svādhyāya* (self-study). 
+This is my online notebook: a place to record my notes on whatever I've been studying or thinking about. I'm putting this here mostly as a personal journaling exercise and to inject some discipline into my own *svādhyāya* (self-study). 
 
 <div>
-na hi kiñcid apūrvam atra vācyam <br>
-&emsp; na ca saṁgranthanakauśalaṁ mam' āsti । <br>
-ata ēva na mē parārthacintā <br>
-&emsp; svamanō vāsayituṁ kr̥taṁ may' ēdam ॥ Bōdhicaryāvatāraḥ।1।2
+न हि किञ्चिदपूर्वमत्र वाच्यं न च संग्रन्थनकौशलं ममास्ति। <br>
+अत एव न मे परार्थचिन्ता स्वमनो वासयितुं कृतं मयेदम्॥ <br>
+बोधिचर्यावतरः।१।२
 </div>
 {: .quote}
 
@@ -31,6 +30,14 @@ But if someone happens to stumbles across this somehow... Welcome!
 
 ### Contemporary Philosophy
 <table>
+	<tr>
+		<td><b>12/19/26&nbsp;</b></td>
+		<td><a href="qm-term-paper-pramod-chavali.html">Concepts of Reference in Physical Theories</a></td>
+	</tr>
+	<tr>
+		<td><b>12/19/26&nbsp;</b></td>
+		<td><a href="term-paper-wittgenstein-seminar-pramod-chavali.html">The Objectivity of Political Values</a></td>
+	</tr>
 	<tr>
 		<td><b>05/25/26&nbsp;</b></td>
 		<td><a href="rawls_5-18-26.html">Some Reflections on Public Reason Theories of Justice</a></td>

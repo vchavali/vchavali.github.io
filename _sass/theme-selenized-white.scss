@@ -9,6 +9,7 @@ $sw-red-dk:  #a4291b; // red-1fg
 $sw-violet:  #7f51d6;
 $sw-blue:    #0064e4;
 $sw-green:   #1d9700;
+$pc-gray:    #a9a9a9;
 
 // Theme roles, used by main.scss and annotated.scss
 $bg:           $sw-white;
@@ -19,8 +20,8 @@ $h2:           $sw-blue;
 $h3:           $sw-blue;
 $h4:           $sw-blue;
 $h5:           $sw-blue; // also used for h6
-$quote:        $sw-green;
-$code:         $sw-violet;
+$quote:        $sw-fg;
+$code:         $sw-green;
 $nav:          $sw-blue;
 $table-border: $sw-fg-em;
 

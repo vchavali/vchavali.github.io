@@ -70,18 +70,33 @@
     src: url(fonts/Raleway-Italic-VF.ttf);
 }
 
+@font-face {
+    font-family: Raleway-Italic-VF;
+    src: url(fonts/Raleway-Italic-VF.ttf);
+}
+
+
+@font-face {
+    font-family: Rajdhani;
+    src: url(fonts/Rajdhani/Rajdhani-Medium.ttf); // Regular is a bit too thin 
+    font-weight: 400;
+}
+@font-face {
+    font-family: Rajdhani;
+    src: url(fonts/Rajdhani/Rajdhani-Bold.ttf);
+    font-weight: 700;
+}
+
 
 body {
     padding-left: 30px;
     padding-right: 30px;
     padding-top: 20px;
     padding-bottom: 10px;
-    // Medium, to match (set-frame-font "iosevka medium") in init.el.
-    // Indic scripts use the hosted Hind fonts for every visitor.
-    font-family: Iosevka, Hind, HindGuntur, NotoSansDevanagiri, monospace;
+    font-family: Iosevka, Rajdhani, Hind, HindGuntur, NotoSansDevanagiri, monospace;
     text-decoration: none;
     font-stretch: normal;
-    font-weight: 500;
+    font-weight: 400;
     font-style: normal;
     color: $fg;
     background: $bg;
