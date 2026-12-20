@@ -5,7 +5,7 @@ layout: default
 
 # Svādhyāyaḥ
 
-स्वाधायान्मा प्रमदः॥ तैत्तिरीय।शीक्षा।११।३
+स्वाध्यायान्मा प्रमदः॥ तैत्तिरीय।शीक्षा।११।३
 {: .titlecaption}
 
 ### About
@@ -20,9 +20,10 @@ layout: default
 This is my online notebook: a place to record my notes on whatever I've been studying or thinking about. I'm putting this here mostly as a personal journaling exercise and to inject some discipline into my own *svādhyāya* (self-study). 
 
 <div>
-न हि किञ्चिदपूर्वमत्र वाच्यं न च संग्रन्थनकौशलं ममास्ति। <br>
-अत एव न मे परार्थचिन्ता स्वमनो वासयितुं कृतं मयेदम्॥ <br>
-बोधिचर्यावतरः।१।२
+न हि किञ्चिदपूर्वमत्र वाच्यम् <br>
+&emsp;न च संग्रन्थनकौशलं ममास्ति। <br>
+अत एव न मे परार्थचिन्ता <br>
+&emsp;स्वमनो वासयितुं कृतं मयेदम्॥ बोधिचर्यावतरः।१।२
 </div>
 {: .quote}
 
