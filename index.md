@@ -17,7 +17,7 @@ layout: default
 </div>
 {: .quote}
 
-This is my online notebook: a place to record my notes on whatever I've been studying or thinking about. I'm putting this here mostly as a personal journaling exercise and to inject some discipline into my own *svādhyāya* (self-study). 
+I’m Pramod and this is my online notebook: a place to record my notes on whatever I've been studying or thinking about. I'm putting this here mostly as a personal journaling exercise and to inject some discipline into my own *svādhyāya* (self-study). 
 
 <div>
 न हि किञ्चिदपूर्वमत्र वाच्यम् <br>
